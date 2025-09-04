@@ -1,0 +1,1 @@
+# WoW Profit UI (Next.js on Vercel)\n\nFrontend for FastAPI backend.
